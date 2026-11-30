@@ -1,4 +1,21 @@
-.Rproj.user
+# RStudio y R
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
+Rplots.pdf
+
+# Datos: se regeneran con MASTER.R y se documentan en documentation/
+data/raw/*
+data/intermediate/*
+data/final/*
+!data/raw/README.md
+!data/intermediate/README.md
+!data/final/README.md
+
+# Datos sin descarga automática: se versionan (ver documentation/ficha.md)
+!data/raw/puntos_riesgo_pais.xlsx
+
+# Intermedios del PDF del artículo. El PDF final, outputs/pdf/, se versiona.
+code/pdf/build/
+code/pdf/__pycache__/

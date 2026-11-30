@@ -14,7 +14,7 @@ library(stringr)
 # Importar base
 
 Puntos_riesgo_país <- 
-  read_excel("data/Puntos riesgo país.xlsx")
+  read_excel("data/raw/puntos_riesgo_pais.xlsx")
 
 # Creación de tema
 
@@ -117,9 +117,9 @@ grafico_riesgo <-
 grafico_riesgo
 
 # Rutas relativas a la raíz del repositorio; la carpeta puede no existir
-dir.create("figures", recursive = TRUE, showWarnings = FALSE)
+dir.create("outputs/graphs", recursive = TRUE, showWarnings = FALSE)
 
-ggsave(filename = "figures/grafico_riesgo_pais.png", 
+ggsave(filename = "outputs/graphs/grafico_riesgo_pais.png", 
        plot = grafico_riesgo, 
        width = 12, 
        height = 8, 

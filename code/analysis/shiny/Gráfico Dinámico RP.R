@@ -29,7 +29,7 @@ ui <- fluidPage(
 server <- function(input, output) {
   # Leemos los datos
   data <- reactive({
-    df <- read_excel("../../data/Puntos riesgo país.xlsx")
+    df <- read_excel("../../../data/raw/puntos_riesgo_pais.xlsx")
     df$Periodo <- as.Date(df$Periodo, format = "%d/%m/%Y")
     df
   })

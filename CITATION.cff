@@ -1,9 +1,11 @@
 cff-version: 1.2.0
 message: "Si usas este material, cítalo con estos datos."
-title: "Riesgo país del Ecuador: código de R para el artículo 'Ecuador en la encrucijada' de El Quantificador"
+title: "Ecuador en la encrucijada: El susurro del riesgo país y su efecto en nuestro día a día"
 type: dataset
 authors:
   - family-names: "Soria"
     given-names: "Andrés"
+url: "https://elquantificador.org/post/economia/2023-08-18-ecuador-en-la-encrucijada/"
+date-released: "2023-08-18"
 repository-code: "https://github.com/elquantificador/riesgo-pais"
 license: MIT

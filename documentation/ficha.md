@@ -1,23 +1,24 @@
 # Ficha del artículo
 
-Completa esta ficha al crear el repositorio y mantenla al día. Es el único
-lugar con datos propios del artículo; el README es igual en todos los
-repositorios.
+Es el único lugar con datos propios del artículo; el README es igual en todos
+los repositorios.
 
 ## Identificación
 
-- **Título:** Riesgo país del Ecuador
+- **Título:** Ecuador en la encrucijada: El susurro del riesgo país y su efecto en nuestro día a día
 - **Descripción del repositorio:** Repositorio con el código de R para el artículo de El Quantificador, "Ecuador en la encrucijada", de Andrés Soria
 - **Autoría:** Andrés Soria
-- **Fecha de publicación:** 2023-08-18 (fecha del artículo en el sitio; el `report/report.Rmd` del repositorio lleva 2023-08-15)
-- **Artículo publicado:** [Ecuador en la encrucijada: El susurro del riesgo país y su efecto en nuestro día a día](https://elquantificador.org/post/economia/2023-08-18-ecuador-en-la-encrucijada/)
+- **Fecha de publicación:** 2023-08-18 (fecha del artículo en el sitio; el informe archivado en `documentation/archive/report/report.Rmd` lleva 2023-08-15)
+- **Artículo publicado:** https://elquantificador.org/post/economia/2023-08-18-ecuador-en-la-encrucijada/
 - **Categoría:** Economía
 - **Edición:** Febrero - Agosto 2023
 
 ## Estado
 
-Publicado en El Quantificador el 2023-08-18. En el repositorio no consta ningún
-pendiente editorial. La serie llega hasta junio de 2023 y no se ha actualizado.
+Publicado el 2023-08-18. El repositorio se adaptó a la estructura de la
+plantilla en noviembre de 2026: `Rscript MASTER.R` corre de punta a punta y
+reproduce el gráfico publicado. La serie llega hasta junio de 2023 y no se ha
+actualizado.
 
 ## Pregunta y alcance
 
@@ -29,50 +30,58 @@ episodios de crisis y recuperación entre 2019 y 2023.
 
 ## Requisitos
 
-- R: la versión no está documentada en el repositorio; el README anterior
-  indica R (≥ 4.1).
-- Paquetes de R: ggplot2, highcharter, lubridate, readxl, shiny, stringr.
+- R 4.5.2 (versión con la que se verificó la corrida de noviembre de 2026).
+- Paquetes de R para el pipeline: ggplot2, lubridate, purrr, readxl, stringr.
+  Para la aplicación Shiny: highcharter, readxl y shiny. Las versiones usadas
+  quedan en `outputs/tables/session_info.txt`.
+- Paso manual: la serie del BCE se descargó a mano y ya está en `data/raw/`.
 
 ## Fuentes de datos
 
 | Fuente | Institución | Periodo | Acceso | Script |
 |---|---|---|---|---|
-| Riesgo país en puntos base, serie mensual (Información Económica) | Banco Central del Ecuador, <https://www.bce.fin.ec/informacioneconomica/> | 2004-07 a 2023-06 | Manual: el archivo ya está en `data/Puntos riesgo país.xlsx` (hoja "Puntos básicos", columnas `Periodo` y `Puntos_base`) | `code/Gráfico riesgo país.R`, `code/shiny/Gráfico Dinámico RP.R`, `report/report.Rmd` (lo leen; no hay script de descarga) |
+| Riesgo país en puntos base, serie mensual (Información Económica) | Banco Central del Ecuador, <https://www.bce.fin.ec/informacioneconomica/> | 2004-07 a 2023-06 | Manual: versionada en `data/raw/puntos_riesgo_pais.xlsx` (hoja "Puntos básicos", columnas `Periodo` y `Puntos_base`) | `code/analysis/01_describe_riesgo_pais.R` y `code/analysis/shiny/Gráfico Dinámico RP.R` |
 
 La descarga no es automática. El repositorio no documenta la ruta exacta dentro
 del portal del BCE ni la fecha de descarga; el README anterior cita el portal
-con fecha de consulta 12 de julio de 2023.
+con fecha de consulta 12 de julio de 2023. Por eso el archivo se conserva
+versionado en `data/raw/`.
 
 ## Salidas
 
-- `figures/grafico_riesgo_pais.png`: gráfico estático de líneas del riesgo país
-  entre enero de 2019 y junio de 2023, con zonas sombreadas que marcan eventos.
-- Aplicación Shiny `code/shiny/Gráfico Dinámico RP.R`: gráfico interactivo
-  (highcharter) con filtro de fechas sobre la serie 2004-2023. Está publicada
-  en <https://elquantificadorandressoria1848.shinyapps.io/Codedinamico/>.
-- `report/report.Rmd`: informe que renderiza la narrativa del artículo con la
-  aplicación embebida (`runtime: shiny`), `refs.bib` y `style.csl`.
+- `outputs/graphs/grafico_riesgo_pais.png`: gráfico estático de líneas del
+  riesgo país entre enero de 2019 y junio de 2023, con zonas sombreadas que
+  marcan eventos (único gráfico del artículo).
+- Aplicación Shiny `code/analysis/shiny/Gráfico Dinámico RP.R`: gráfico
+  interactivo (highcharter) con filtro de fechas sobre la serie 2004-2023.
+  Está publicada en <https://elquantificadorandressoria1848.shinyapps.io/Codedinamico/>.
+  No forma parte de `MASTER.R`; se abre con
+  `shiny::runApp("code/analysis/shiny/Gráfico Dinámico RP.R")`.
+- `outputs/tables/session_info.txt`: registro de la corrida.
 
-## Cómo replicar en este repositorio
+`code/analysis/01_describe_riesgo_pais.R` lee el archivo de Excel, pero
+construye el gráfico con los vectores `periodo` y `puntos_base` escritos a mano
+en el script (enero de 2019 a junio de 2023). En la revisión de noviembre de
+2026 esos 54 valores coinciden con los del Excel. Las cifras que cita el texto
+para 2008 y 2009 (3604 y 4731 puntos base) también coinciden con el Excel; el
+máximo de 2035 puntos base de agosto de 2023 queda fuera de la serie.
 
-Este repositorio no tiene `MASTER.R`; cada pieza se ejecuta por separado, según
-el README anterior y los scripts. No hay pasos de limpieza ni descarga: el
-único dato es `data/Puntos riesgo país.xlsx`, que ya está en el repositorio.
+La figura de `article/images/` es la publicada y el pipeline no la
+sobrescribe. La corrida de noviembre de 2026 reproduce el mismo gráfico; solo
+cambian el color del texto de los ejes y el tamaño de los puntos, por la
+versión actual de ggplot2.
 
-1. Instala los paquetes de la lista de Requisitos. Los scripts solo llaman a
-   `library()`, no instalan nada.
-2. Gráfico estático: ejecuta `source("code/Gráfico riesgo país.R")` con la
-   raíz del repositorio como directorio de trabajo. El script lee
-   `data/Puntos riesgo país.xlsx` y guarda en
-   `figures/grafico_riesgo_pais.png` (crea `figures/` si no existe).
-3. Aplicación Shiny: abre `code/shiny/Gráfico Dinámico RP.R` y usa "Run App", o
-   ejecuta `shiny::runApp("code/shiny/Gráfico Dinámico RP.R")`.
-4. Informe: abre `report/report.Rmd` y usa "Knit to HTML".
+## Cambios al adaptar el repositorio
 
-Observación verificada en el código: `code/Gráfico riesgo país.R` lee el
-archivo de Excel, pero construye el gráfico con los vectores `periodo` y
-`puntos_base` escritos a mano en el script (enero de 2019 a junio de 2023),
-no con los datos leídos. La aplicación Shiny y el informe sí usan el Excel.
+- `code/Gráfico riesgo país.R` pasó a
+  `code/analysis/01_describe_riesgo_pais.R`; `code/shiny/` a
+  `code/analysis/shiny/`.
+- `data/Puntos riesgo país.xlsx` pasó a `data/raw/puntos_riesgo_pais.xlsx`;
+  la figura de `figures/` a `outputs/graphs/`; el informe `report/`
+  (`report.Rmd` con la aplicación embebida, referencias y estilo) a
+  `documentation/archive/report/`, sin cambios. El informe archivado conserva
+  sus rutas antiguas.
+- En los scripts solo cambiaron las rutas de lectura y escritura.
 
 ## README anterior
 
