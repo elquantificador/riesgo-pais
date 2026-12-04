@@ -1,0 +1,330 @@
+{
+  "id": "riesgo-pais-2023-grafico1",
+  "kind": "line-events",
+  "config": {
+    "x": "month",
+    "y": "basis_points",
+    "series": "series",
+    "palette": {
+      "Riesgo país": "#000000"
+    },
+    "y_domain": [0, 5500],
+    "y_ticks": [500, 1500, 2500, 3500, 4500, 5500],
+    "y_label": "Puntos base (1 = 0.01%)",
+    "bands": [
+      {
+        "start": "2019-10-01",
+        "end": "2019-12-01",
+        "fill": "#ffd8d8"
+      },
+      {
+        "start": "2020-02-01",
+        "end": "2020-04-01",
+        "fill": "#ffd8d8"
+      },
+      {
+        "start": "2020-07-01",
+        "end": "2020-09-01",
+        "fill": "#d8ffd8"
+      },
+      {
+        "start": "2021-01-01",
+        "end": "2021-04-01",
+        "fill": "#d8ffd8"
+      },
+      {
+        "start": "2022-05-01",
+        "end": "2022-09-01",
+        "fill": "#ffd8d8"
+      },
+      {
+        "start": "2023-01-01",
+        "end": "2023-03-01",
+        "fill": "#ffd8d8"
+      },
+      {
+        "start": "2023-04-01",
+        "end": "2023-06-01",
+        "fill": "#efefef"
+      }
+    ],
+    "heading": {
+      "title": "Riesgo país Ecuador 2019-2023",
+      "subtitle": "Puntos base mensuales de los bonos soberanos sobre la tasa libre de riesgo"
+    },
+    "source_note": "El riesgo país indica la diferencia entre la tasa de interés de los bonos soberanos del gobierno de un país (riesgosa) y la tasa de interés libre de riesgo (bonos E.E.U.U.). Un punto base es 0.01%. La primera zona roja del gráfico denota el período de la crisis política causada por el paro nacional en octubre del 2019. La segunda zona roja indica al inicio de la pandemia del COVID-19 a finales de febrero. La primera zona verde es la disminución asociada con el préstamo del FMI. La segunda zona verde indica la caída del RP durante posicionamiento del gobierno de Guillermo Lasso (CREO). La tercera zona roja muestra el período donde de otro paro nacional que tomó fuerza en Julio 2022. Por último, se denota una zona roja en el comienzo del 2023 donde se observó inestabilidad del gobierno durante el juicio político al presidente Guillermo Lasso. Finalmente en gris se denotan los eventos en curso a la fecha de elaboración del gráfico tras la disolución de la Asamblea Nacional por \"muerte cruzada\". Datos del Banco Central del Ecuador."
+  },
+  "source_script": "code/analysis/02_export_observable_json.R",
+  "data": [
+    {
+      "month": "2019-01-01",
+      "series": "Riesgo país",
+      "basis_points": 690
+    },
+    {
+      "month": "2019-02-01",
+      "series": "Riesgo país",
+      "basis_points": 584
+    },
+    {
+      "month": "2019-03-01",
+      "series": "Riesgo país",
+      "basis_points": 592
+    },
+    {
+      "month": "2019-04-01",
+      "series": "Riesgo país",
+      "basis_points": 560
+    },
+    {
+      "month": "2019-05-01",
+      "series": "Riesgo país",
+      "basis_points": 619
+    },
+    {
+      "month": "2019-06-01",
+      "series": "Riesgo país",
+      "basis_points": 580
+    },
+    {
+      "month": "2019-07-01",
+      "series": "Riesgo país",
+      "basis_points": 603
+    },
+    {
+      "month": "2019-08-01",
+      "series": "Riesgo país",
+      "basis_points": 705
+    },
+    {
+      "month": "2019-09-01",
+      "series": "Riesgo país",
+      "basis_points": 677
+    },
+    {
+      "month": "2019-10-01",
+      "series": "Riesgo país",
+      "basis_points": 789
+    },
+    {
+      "month": "2019-11-01",
+      "series": "Riesgo país",
+      "basis_points": 1146
+    },
+    {
+      "month": "2019-12-01",
+      "series": "Riesgo país",
+      "basis_points": 826
+    },
+    {
+      "month": "2020-01-01",
+      "series": "Riesgo país",
+      "basis_points": 1018
+    },
+    {
+      "month": "2020-02-01",
+      "series": "Riesgo país",
+      "basis_points": 1466
+    },
+    {
+      "month": "2020-03-01",
+      "series": "Riesgo país",
+      "basis_points": 4553
+    },
+    {
+      "month": "2020-04-01",
+      "series": "Riesgo país",
+      "basis_points": 5129
+    },
+    {
+      "month": "2020-05-01",
+      "series": "Riesgo país",
+      "basis_points": 3907
+    },
+    {
+      "month": "2020-06-01",
+      "series": "Riesgo país",
+      "basis_points": 3373
+    },
+    {
+      "month": "2020-07-01",
+      "series": "Riesgo país",
+      "basis_points": 2755
+    },
+    {
+      "month": "2020-08-01",
+      "series": "Riesgo país",
+      "basis_points": 2813
+    },
+    {
+      "month": "2020-09-01",
+      "series": "Riesgo país",
+      "basis_points": 1015
+    },
+    {
+      "month": "2020-10-01",
+      "series": "Riesgo país",
+      "basis_points": 1029
+    },
+    {
+      "month": "2020-11-01",
+      "series": "Riesgo país",
+      "basis_points": 1065
+    },
+    {
+      "month": "2020-12-01",
+      "series": "Riesgo país",
+      "basis_points": 1062
+    },
+    {
+      "month": "2021-01-01",
+      "series": "Riesgo país",
+      "basis_points": 1273
+    },
+    {
+      "month": "2021-02-01",
+      "series": "Riesgo país",
+      "basis_points": 1226
+    },
+    {
+      "month": "2021-03-01",
+      "series": "Riesgo país",
+      "basis_points": 1201
+    },
+    {
+      "month": "2021-04-01",
+      "series": "Riesgo país",
+      "basis_points": 764
+    },
+    {
+      "month": "2021-05-01",
+      "series": "Riesgo país",
+      "basis_points": 730
+    },
+    {
+      "month": "2021-06-01",
+      "series": "Riesgo país",
+      "basis_points": 776
+    },
+    {
+      "month": "2021-07-01",
+      "series": "Riesgo país",
+      "basis_points": 790
+    },
+    {
+      "month": "2021-08-01",
+      "series": "Riesgo país",
+      "basis_points": 751
+    },
+    {
+      "month": "2021-09-01",
+      "series": "Riesgo país",
+      "basis_points": 835
+    },
+    {
+      "month": "2021-10-01",
+      "series": "Riesgo país",
+      "basis_points": 847
+    },
+    {
+      "month": "2021-11-01",
+      "series": "Riesgo país",
+      "basis_points": 891
+    },
+    {
+      "month": "2021-12-01",
+      "series": "Riesgo país",
+      "basis_points": 869
+    },
+    {
+      "month": "2022-01-01",
+      "series": "Riesgo país",
+      "basis_points": 768
+    },
+    {
+      "month": "2022-02-01",
+      "series": "Riesgo país",
+      "basis_points": 755
+    },
+    {
+      "month": "2022-03-01",
+      "series": "Riesgo país",
+      "basis_points": 810
+    },
+    {
+      "month": "2022-04-01",
+      "series": "Riesgo país",
+      "basis_points": 816
+    },
+    {
+      "month": "2022-05-01",
+      "series": "Riesgo país",
+      "basis_points": 802
+    },
+    {
+      "month": "2022-06-01",
+      "series": "Riesgo país",
+      "basis_points": 1165
+    },
+    {
+      "month": "2022-07-01",
+      "series": "Riesgo país",
+      "basis_points": 1336
+    },
+    {
+      "month": "2022-08-01",
+      "series": "Riesgo país",
+      "basis_points": 1550
+    },
+    {
+      "month": "2022-09-01",
+      "series": "Riesgo país",
+      "basis_points": 1753
+    },
+    {
+      "month": "2022-10-01",
+      "series": "Riesgo país",
+      "basis_points": 1570
+    },
+    {
+      "month": "2022-11-01",
+      "series": "Riesgo país",
+      "basis_points": 1333
+    },
+    {
+      "month": "2022-12-01",
+      "series": "Riesgo país",
+      "basis_points": 1250
+    },
+    {
+      "month": "2023-01-01",
+      "series": "Riesgo país",
+      "basis_points": 1216
+    },
+    {
+      "month": "2023-02-01",
+      "series": "Riesgo país",
+      "basis_points": 1765
+    },
+    {
+      "month": "2023-03-01",
+      "series": "Riesgo país",
+      "basis_points": 1917
+    },
+    {
+      "month": "2023-04-01",
+      "series": "Riesgo país",
+      "basis_points": 1757
+    },
+    {
+      "month": "2023-05-01",
+      "series": "Riesgo país",
+      "basis_points": 1911
+    },
+    {
+      "month": "2023-06-01",
+      "series": "Riesgo país",
+      "basis_points": 1922
+    }
+  ]
+}
