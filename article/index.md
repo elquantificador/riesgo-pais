@@ -12,7 +12,7 @@ tags:
 - Gobierno
 - Riesgo país
 description: Andrés Soria explica qué significa el riesgo país en Ecuador y por qué su evolución importa para la economía y la vida cotidiana.
-doc_id: QNT-82FD-67BC-2DDD
+doc_id: QNT-3701-9A5C-3EF2
 edition: Febrero - Agosto 2023
 bibliography: references.bib
 csl: citation-es.csl
@@ -28,7 +28,7 @@ La respuesta no es una sola, ya que existen varias conflictivas. Sin embargo, ha
 
 # Desentrañando al objeto: ¿qué es el riesgo país y cómo afecta al gobierno?
 
-<iframe height="500" width="100%" frameborder="no" src="https://elquantificadorandressoria1848.shinyapps.io/Codedinamico/"> </iframe>
+<iframe title="Gráfico interactivo del artículo" height="500" width="100%" frameborder="no" src="https://elquantificadorandressoria1848.shinyapps.io/Codedinamico/"> </iframe>
 
 Anteriormente tienen a su disposición una serie de tiempo con todos los datos registrados del riesgo país en el Banco Central del Ecuador. El visualizador dinámico permite observar el indicador en cualquier período que se desee. Sin embargo, hay que conceptualizar: ¿qué representa el riesgo país? 
 
